@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-110859-B9E8-PoincareSphereOppositeSumSmoothHomologyBall",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "be0c7238be33b2664b3e93f29b26c5aeb16d67f46ffb413afef94f12525ef1c5",
+      "source": {
+        "revision": "143c8656552af5d8ce102a67959ae3b629a0a8d5",
+        "path": "README.md",
+        "sha256": "796d7bc72a7dac7dc913ca6016fbfb3c44b002437006621fdd6163c3bc6df20f",
+        "authors": [
+          "Open Problem Garden (rybu)"
+        ],
+        "locator": "Open Problem Garden, node 37145, Discussion, connected sum and tubular neighbourhood",
+        "prior_credit": "The Garden describes the tube removal explicitly. Reversing orientation gives the inverse in integral homology cobordism, as recalled by Şavk."
+      },
+      "reading": {
+        "en": {
+          "statement": "For the Poincaré sphere $M$, the connected sum $M\\#(-M)$ bounds a smooth integral homology four-ball obtained by deleting an open tube around a vertical arc in $M\\times[0,1]$.",
+          "title": "A smooth integral homology ball for the doubled Poincaré sphere",
+          "value": "The punctured product construction realizes cancellation by orientation reversal."
+        },
+        "zh": {
+          "statement": "设 $M$ 为庞加莱球面。从 $M\\times[0,1]$ 挖去一条竖直弧的开管状邻域，得到以 $M\\#(-M)$ 为边界的光滑整数同调四球。",
+          "title": "庞加莱球面与反向副本的连通和界定光滑整数同调四球",
+          "value": "去球后的乘积给出反向副本相消的具体填充。"
+        }
+      }
+    }
+  }
 }

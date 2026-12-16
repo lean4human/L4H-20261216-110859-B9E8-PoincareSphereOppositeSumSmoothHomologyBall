@@ -1,0 +1,99 @@
+{
+  "clauses": [
+    {
+      "excerpt": "Poincare Dodecahedral space",
+      "id": "sphere",
+      "lean_fragment": "(z 0)^2 + (z 1)^3 + (z 2)^5 = 0",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "open tubular neighbourhood",
+      "id": "tube",
+      "lean_fragment": "f '' Metric.ball 0 1",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "$ M \\times I $",
+      "id": "product",
+      "lean_fragment": "p.1 ∉ U ∧ p.2 ∈ Set.Icc 0 1",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "connect-sum",
+      "id": "boundary",
+      "lean_fragment": "(𝓡∂ 4).boundary W = D",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "homology 4-ball",
+      "id": "homology",
+      "lean_fragment": "pattern37145 ℤ (TopCat.of W) {0}",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-143c8656552af5d8ce102a67959ae3b629a0a8d5",
+  "reading": {
+    "en": {
+      "contribution": "The punctured product construction realizes cancellation by orientation reversal.",
+      "credit": "The Garden describes the tube removal explicitly. Reversing orientation gives the inverse in integral homology cobordism, as recalled by Şavk.",
+      "motivation": "The single sphere has an obstruction, while the two summands cancel in the cobordism group.",
+      "statement": "For the Poincaré sphere $M$, the connected sum $M\\#(-M)$ bounds a smooth integral homology four-ball obtained by deleting an open tube around a vertical arc in $M\\times[0,1]$.",
+      "title": "A smooth integral homology ball for the doubled Poincaré sphere"
+    },
+    "zh": {
+      "contribution": "去球后的乘积给出反向副本相消的具体填充。",
+      "credit": "原页给出挖去管状邻域的构造。Şavk 综述说明了反向副本在整数同调配边群中给出逆元。",
+      "motivation": "单个球面的填充受到阻碍，两个加项在配边群中相消。",
+      "statement": "设 $M$ 为庞加莱球面。从 $M\\times[0,1]$ 挖去一条竖直弧的开管状邻域，得到以 $M\\#(-M)$ 为边界的光滑整数同调四球。",
+      "title": "庞加莱球面与反向副本的连通和界定光滑整数同调四球"
+    }
+  },
+  "repository": "lean4human/L4H-20261216-110859-B9E8-PoincareSphereOppositeSumSmoothHomologyBall",
+  "review_scope": {
+    "boundary_cases": "The open embedding is defined on the entire coordinate space, giving a collar on both sides of the unit sphere. The tube reaches both interval ends. Removing the open tube retains its side.",
+    "correspondence": {
+      "conclusion": "The specified product admits a compact smooth four-manifold structure with integral homology of a point and boundary exactly D.",
+      "correspondence": "Excision for the punctured sphere identifies the relative homology with that of a ball modulo its boundary. The fundamental class maps to a generator, so the punctured sphere has the homology of a point. The interval retracts to an endpoint. Its two ends induce opposite orientations, and the side cylinder joins their spherical boundaries, giving the indicated connected sum.",
+      "definitions": "The Poincaré sphere is the link of the Brieskorn polynomial with exponents two, three and five. Positive weighted dilation with weights 15, 10 and 6 scales the polynomial by the thirtieth power. On each nonzero orbit the squared norm increases strictly from zero to infinity with positive derivative. Every positive link radius therefore gives a diffeomorphic link, including radius one. The complement of the open tube is the punctured sphere times the closed interval. D is the union of the two punctured end faces and the spherical side.",
+      "hypotheses": "Use a coordinate ball with collared boundary. Smooth the corners of the remaining product. Homology has integer coefficients.",
+      "reviewer": "site-review-9zGBrrs2xvt-RzFBv2_fvax8ZydgfAPIPnaUeNA8RtU",
+      "scope": "The codomain of the chart is a metric space. The subspace product is Hausdorff and second countable. Rounding the corners and pulling back the smooth structure by a homeomorphism of pairs keeps the specified boundary. No assertion of contractibility is required.",
+      "source_statement": "For the Poincaré sphere $M$, the connected sum $M\\#(-M)$ bounds a smooth integral homology four-ball obtained by deleting an open tube around a vertical arc in $M\\times[0,1]$."
+    },
+    "dependencies": "Mathlib singular homology with module coefficients, smooth manifolds with boundary and topological spaces.",
+    "domains": "Use a coordinate ball with collared boundary. Smooth the corners of the remaining product. Homology has integer coefficients.",
+    "nonvacuity": "A chart restricted to an open ball and reparametrized by Euclidean space supplies the embedding. The remaining space is nonempty.",
+    "preparer": "site-publication-143c8656552af5d8ce102a67959ae3b629a0a8d5",
+    "reviewer": "site-review-9zGBrrs2xvt-RzFBv2_fvax8ZydgfAPIPnaUeNA8RtU",
+    "source_sha256": "796d7bc72a7dac7dc913ca6016fbfb3c44b002437006621fdd6163c3bc6df20f",
+    "target_digest": "be0c7238be33b2664b3e93f29b26c5aeb16d67f46ffb413afef94f12525ef1c5"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Open Problem Garden (rybu)"
+    ],
+    "locator": "Open Problem Garden, node 37145, Discussion, connected sum and tubular neighbourhood",
+    "path": "README.md",
+    "prior_credit": "The Garden describes the tube removal explicitly. Reversing orientation gives the inverse in integral homology cobordism, as recalled by Şavk.",
+    "revision": "143c8656552af5d8ce102a67959ae3b629a0a8d5",
+    "sha256": "796d7bc72a7dac7dc913ca6016fbfb3c44b002437006621fdd6163c3bc6df20f"
+  },
+  "source_digest": "796d7bc72a7dac7dc913ca6016fbfb3c44b002437006621fdd6163c3bc6df20f",
+  "sources": {
+    "README.md": {
+      "sha256": "796d7bc72a7dac7dc913ca6016fbfb3c44b002437006621fdd6163c3bc6df20f"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Analysis.Complex.Basic\nimport Mathlib.AlgebraicTopology.SingularHomology.Basic\nimport Mathlib.Algebra.Category.ModuleCat.Abelian\nimport Mathlib.Algebra.Category.ModuleCat.Colimits\nimport Mathlib.Geometry.Manifold.Instances.Real\nimport Mathlib.Geometry.Manifold.IsManifold.InteriorBoundary\n\nopen AlgebraicTopology Manifold\nopen scoped ContDiff Manifold\n\nabbrev P37145 := {z : Fin 3 → ℂ //\n  (z 0)^2 + (z 1)^3 + (z 2)^5 = 0 ∧ ∑ i, ‖z i‖^2 = 1}\n\nnoncomputable def group37145 (R : Type) [CommRing R] (X : TopCat.{0}) (j : ℕ) :\n    ModuleCat.{0} R :=\n  ((singularHomologyFunctor (ModuleCat R) j).obj (ModuleCat.of R R)).obj X\n\ndef pattern37145 (R : Type) [CommRing R] (X : TopCat.{0}) (D : Set ℕ) : Prop :=\n  ∀ j, (j ∈ D → Nonempty (group37145 R X j ≃ₗ[R] R)) ∧\n    (j ∉ D → Subsingleton (group37145 R X j))\n\nabbrev E37145 := EuclideanSpace ℝ (Fin 3)\n\ndef wishpool_target_prop : Prop :=\n  ∃ f : E37145 → P37145, Topology.IsOpenEmbedding f ∧\n    let U := f '' Metric.ball 0 1\n    let V := f '' Metric.sphere 0 1\n    let W := {p : P37145 × ℝ // p.1 ∉ U ∧ p.2 ∈ Set.Icc 0 1}\n    let D : Set W := {p | p.val.2 = 0 ∨ p.val.2 = 1 ∨ p.val.1 ∈ V}\n    CompactSpace W ∧ pattern37145 ℤ (TopCat.of W) {0} ∧\n      ∃ a : ChartedSpace (EuclideanHalfSpace 4) W,\n        letI := a\n        IsManifold (𝓡∂ 4) ∞ W ∧ (𝓡∂ 4).boundary W = D",
+    "state": "preparing",
+    "target_digest": "be0c7238be33b2664b3e93f29b26c5aeb16d67f46ffb413afef94f12525ef1c5"
+  },
+  "target_id": "proposition"
+}

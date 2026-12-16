@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Either choice of orientation yields the same doubled connected sum up to orientation conventions.",
+      "clause": "sphere",
+      "conclusion": "It supplies the ambient three-manifold used at every height of the product.",
+      "definitions": "The nonzero complex link represents the smooth Poincaré homology three-sphere.",
+      "dependencies": "The survey's Brieskorn descriptions identify this link and its homology sphere type.",
+      "hypotheses": "Its integral homology agrees with that of the standard three-sphere.",
+      "nonvacuity": "The link has nonempty smooth coordinate neighborhoods containing closed embedded three-balls.",
+      "quantifiers": "The construction specializes to one fixed complex link with the exponents two, three and five.",
+      "scope_and_credit": "This row specializes to the Poincaré example described explicitly in the source.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The closed coordinate sphere is retained and supplies the side of the new boundary.",
+      "clause": "tube",
+      "conclusion": "Removing the open ball at every height is deleting a neighborhood of a vertical arc.",
+      "definitions": "The image of the open coordinate ball is the cross-section of the product tube.",
+      "dependencies": "Compactness of the closed unit ball and the ambient Hausdorff property ensure its embedded closed ball is closed.",
+      "hypotheses": "Choose a smooth chart and rescale a smaller coordinate neighborhood to contain the closed unit ball.",
+      "nonvacuity": "The link has smooth local coordinates, so a small embedded ball supplies an actual tube.",
+      "quantifiers": "There exists an open embedding of real three-space into the fixed link whose unit open ball is removed.",
+      "scope_and_credit": "The Garden gives precisely a product tube around one vertical arc.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At time zero and time one punctured end faces remain, meeting the vertical side at their two-dimensional boundary spheres.",
+      "clause": "product",
+      "conclusion": "The remaining product has the topology of the source's tube complement.",
+      "definitions": "The closed interval includes the two end faces and the first factor is the punctured homology sphere.",
+      "dependencies": "Projection and the constant-height inclusion give a deformation retraction onto the punctured sphere.",
+      "hypotheses": "The removed cross-section is open in the closed three-manifold.",
+      "nonvacuity": "The punctured sphere is nonempty and compact, and the product with the compact interval is compact.",
+      "quantifiers": "The remaining space consists of all pairs of an exterior point and a height in the closed unit interval.",
+      "scope_and_credit": "The explicit topological model keeps the product corners available for rounding.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The corners belong to the stated boundary both before and after rounding under its topological identification.",
+      "clause": "boundary",
+      "conclusion": "The end faces carry opposite orientations and the side identifies their connecting sphere boundaries.",
+      "definitions": "The subset is the union of the two punctured end faces and the side cylinder over the removed ball's sphere.",
+      "dependencies": "The collar theorem and the standard smoothing of product corners give the required smooth structure.",
+      "hypotheses": "The faces meet along the two copies of the coordinate sphere and the product corners can be rounded.",
+      "nonvacuity": "A closed three-ball times an interval illustrates the same boundary gluing with rounded corners.",
+      "quantifiers": "A smooth half-space atlas exists on the remaining product whose boundary is exactly the specified subset.",
+      "scope_and_credit": "The boundary is the connected sum of the original Poincaré sphere and its orientation reverse, as described in the source.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "In degree three the orientation class maps isomorphically to the relative local class of the removed ball.",
+      "clause": "homology",
+      "conclusion": "The product deformation retraction transfers that homology pattern to the smooth four-dimensional witness.",
+      "definitions": "The degree-zero homology is one copy of the integers and positive-degree homology groups are zero.",
+      "dependencies": "Excision and the homology exact sequence for the punctured sphere prove acyclicity, followed by homotopy invariance.",
+      "hypotheses": "Deleting the interior of a smoothly embedded ball from an integral homology sphere leaves an acyclic punctured manifold.",
+      "nonvacuity": "The punctured manifold remains connected and compact, which gives a nonempty degree-zero component.",
+      "quantifiers": "The asserted pattern holds in every degree for the full tube-complement product.",
+      "scope_and_credit": "This verifies the stated homology ball conclusion without replacing it by contractibility.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "20a0ef0b2c24189c933007d61c834079d8d519a4706bca9cceb8d02d20668a7f",
+  "repository": "lean4human/L4H-20261216-110859-B9E8-PoincareSphereOppositeSumSmoothHomologyBall",
+  "reviewer_operation": "site-review-9zGBrrs2xvt-RzFBv2_fvax8ZydgfAPIPnaUeNA8RtU",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Delete an open coordinate three-ball at every height. The remaining product retracts to the punctured homology sphere, which is acyclic by excision and the long exact sequence. The smooth product corners can be rounded, preserving the boundary subset topologically. The two punctured end faces have opposite orientations, and their boundaries are joined by the side cylinder. This is the connected sum appearing in the archived discussion.",
+  "source_digest": "796d7bc72a7dac7dc913ca6016fbfb3c44b002437006621fdd6163c3bc6df20f",
+  "target_id": "proposition"
+}
